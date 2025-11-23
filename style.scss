@@ -1,0 +1,83 @@
+// ---------------------------
+// 1. Змінні
+// ---------------------------
+$main-color: #3498db;          // основний колір сторінки
+$text-color: #ffffff;          // колір тексту
+$heading-font-size: 24px;      // розмір шрифту заголовків
+
+// ---------------------------
+// 2. Міксин для закруглення кутів
+// ---------------------------
+@mixin rounded-corners($radius) {
+  border-radius: $radius;
+}
+
+// ---------------------------
+// 3. Стилі сторінки
+// ---------------------------
+body {
+  background-color: $main-color;
+  color: $text-color;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+// ---------------------------
+// 4. Шапка та меню з вкладеністю
+// ---------------------------
+header {
+  background-color: darken($main-color, 10%);
+  padding: 15px;
+  text-align: center;
+
+  h1 {
+    font-size: $heading-font-size;
+    margin: 0;
+  }
+
+  nav {
+    margin-top: 10px;
+
+    ul {
+      list-style: none;
+      padding: 0;
+
+      li {
+        display: inline-block;
+        margin: 0 10px;
+
+        a {
+          color: $text-color;
+          text-decoration: none;
+          padding: 8px 12px;
+          @include rounded-corners(6px);
+
+          &:hover {
+            background-color: lighten($main-color, 10%);
+          }
+        }
+      }
+    }
+  }
+}
+
+// ---------------------------
+// 5. Кнопка з амперсандом
+// ---------------------------
+.btn {
+  background-color: $text-color;
+  color: $main-color;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: bold;
+  @include rounded-corners(10px);
+  transition: 0.3s;
+
+  // автоматичний .btn:hover через &
+  &:hover {
+    background-color: lighten($text-color, 20%);
+    color: darken($main-color, 20%);
+  }
+}

@@ -1,0 +1,54 @@
+body {
+  background-color: #3498db;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: rgb(33.1380753138, 125.1882845188, 186.8619246862);
+  padding: 15px;
+  text-align: center;
+}
+header h1 {
+  font-size: 24px;
+  margin: 0;
+}
+header nav {
+  margin-top: 10px;
+}
+header nav ul {
+  list-style: none;
+  padding: 0;
+}
+header nav ul li {
+  display: inline-block;
+  margin: 0 10px;
+}
+header nav ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+header nav ul li a:hover {
+  background-color: rgb(95.3179916318, 173.9790794979, 226.6820083682);
+}
+
+.btn {
+  background-color: #ffffff;
+  color: #3498db;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+.btn:hover {
+  background-color: white;
+  color: rgb(25.4560669456, 96.1673640167, 143.5439330544);
+}
+
+/*# sourceMappingURL=style.css.map */
